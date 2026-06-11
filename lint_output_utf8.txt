@@ -1,0 +1,107 @@
+﻿
+> frontend@0.1.0 lint
+> eslint
+
+
+F:\Anrigravity\Bin-Masud\frontend\initDb.js
+  1:12  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  2:14  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+F:\Anrigravity\Bin-Masud\frontend\remove_bg.js
+  1:14  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  2:14  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+F:\Anrigravity\Bin-Masud\frontend\src\app\admin\page.tsx
+    6:27   warning  'BarChart' is defined but never used      @typescript-eslint/no-unused-vars
+    6:37   warning  'Bar' is defined but never used           @typescript-eslint/no-unused-vars
+   33:40   error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   34:44   error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   35:46   error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   60:37   error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   60:44   error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   62:50   error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   63:107  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   67:25   error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   92:14   warning  'e' is defined but never used             @typescript-eslint/no-unused-vars
+   97:37   error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  111:14   warning  'e' is defined but never used             @typescript-eslint/no-unused-vars
+  122:14   warning  'e' is defined but never used             @typescript-eslint/no-unused-vars
+  127:45   error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  136:14   warning  'e' is defined but never used             @typescript-eslint/no-unused-vars
+  158:14   warning  'e' is defined but never used             @typescript-eslint/no-unused-vars
+
+F:\Anrigravity\Bin-Masud\frontend\src\app\api\chat\route.ts
+  53:12  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+
+F:\Anrigravity\Bin-Masud\frontend\src\app\api\orders\[id]\route.ts
+  18:12  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+
+F:\Anrigravity\Bin-Masud\frontend\src\app\api\orders\route.ts
+  21:12  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+  42:12  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+  65:12  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+
+F:\Anrigravity\Bin-Masud\frontend\src\app\api\products\route.ts
+  16:12  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+  37:12  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+  59:12  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+  81:12  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+
+F:\Anrigravity\Bin-Masud\frontend\src\app\checkout\page.tsx
+    8:67  warning  'MapPin' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       @typescript-eslint/no-unused-vars
+   60:9   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+F:\Anrigravity\Bin-Masud\frontend\src\app\checkout\page.tsx:60:9
+  58 |       const addr = user.savedAddresses.find(a => a.id === selectedAddressId);
+  59 |       if (addr) {
+> 60 |         setFormData(prev => ({
+     |         ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  61 |           ...prev,
+  62 |           street: addr.street,
+  63 |           city: addr.city,  react-hooks/set-state-in-effect
+  121:14  warning  'error' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+
+F:\Anrigravity\Bin-Masud\frontend\src\app\fragrance-finder\page.tsx
+  122:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+F:\Anrigravity\Bin-Masud\frontend\src\app\login\page.tsx
+  44:14  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+
+F:\Anrigravity\Bin-Masud\frontend\src\app\page.tsx
+    9:50   warning  'Star' is defined but never used                                 @typescript-eslint/no-unused-vars
+   19:32   error    Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+   37:33   error    Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+  210:128  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  328:18   error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+F:\Anrigravity\Bin-Masud\frontend\src\app\profile\page.tsx
+   18:40  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+   19:44  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+   58:6   warning  React Hook useEffect has a missing dependency: 'updateUser'. Either include it or remove the dependency array                                                                                                                                                                            react-hooks/exhaustive-deps
+   80:33  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+   81:32  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+  182:76  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+  187:63  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+  231:54  warning  'e' is defined but never used                                                                                                                                                                                                                                                            @typescript-eslint/no-unused-vars
+  239:65  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+  275:31  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  379:81  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+
+F:\Anrigravity\Bin-Masud\frontend\src\app\shop\[id]\page.tsx
+   5:10  warning  'motion' is defined but never used        @typescript-eslint/no-unused-vars
+   6:24  warning  'Star' is defined but never used          @typescript-eslint/no-unused-vars
+  14:26  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  53:42  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  62:37  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Anrigravity\Bin-Masud\frontend\src\components\ui\ChatWidget.tsx
+  48:14  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+
+Γ£û 57 problems (30 errors, 27 warnings)
+

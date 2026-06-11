@@ -1,0 +1,62 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
+const fs = require('fs');
+const path = require('path');
+
+const attarList = [
+  "24 CARET", "24 CARET SP", "ACQUA DI GIO-BY-(ARMANI)", "AFTERNOON SWIM", "AL ZUBRA",
+  "AL ZUBRA ECCO", "ALF LAILA 1001 NIGHTE", "ALF ZOHRA", "ALFEEN", "AMBER WOOD-BY-(AJMAL)",
+  "AMEER AL OUD", "AMEER AL OUD SUPER", "AQSA SANDAL", "ARABIAN OUD", "ARBA WARDAT-BY-(RASSASI)",
+  "AREBIAN SEA", "ASLI MOGRA", "ASMA SANDAL", "AURAM-BY-(AJMAL)", "AZARO WONTED-BY-(AZZARO)",
+  "BACARAT ROUGE ECCO", "BADEEAL OUD SP-BY-(LATAFA)", "BAKHOOR", "BIN SHEKH", "BLACK BERY MUSK WOMEN",
+  "BLACK MUSK", "BLACK OUD", "BLUE LADY", "BLUE MUSK", "BLUE OUD",
+  "BLUE WOMEN", "BLUE ZIARAT", "BROWN MUSK", "BRUT", "BURBARY BLOSOOM",
+  "BURBERRY WEEKEND", "BURBERRY-G", "C K 1-BY-(C K)", "C R 7", "CHARLI",
+  "CHOCOLATE MUSK", "COBRA", "COOL SHOWER", "COOL WATER BLUE", "CREED AVENTUS SP-BY-(CREED)",
+  "CREED AVENTUS-BY-(CREED)", "D OUD MALIKI", "D OUD SAALIM", "D OUD SALATIN", "D OUD SHEKH",
+  "D.P.G", "DAHLIA", "DANA", "DIRHAM GOLD", "DOVE", "DUBAI GOLD",
+  "DUNHILL BLUE (S.R.K)", "DUNHILL DESIRE (S.R.K)", "ECLAIR", "ESCEDA GRAFITY", "FAIZA SANDAL",
+  "FAKHIR", "FANTASIA", "FARAZ", "FASLI GULAB", "FAWAKE GOLD", "FAWAKE ZAM ZAM",
+  "FITRAT", "GARDEN BLOOM", "GIVENCHY ICE BLUE", "GOLD SANDAL", "GOLDIE SANDAL",
+  "GREEN AJMERI", "GUCCI BAMBOO-BY-(GUCCI)", "GUCCI FLORA-BY-(GUCCI)", "GUCCI FLORA-G",
+  "GUCCI GUILTY-BY-(GUCCI)", "GUCCI RUSH-BY-(GUCCI)", "HAWAS ICE ECCO", "HAWAS ICE-BY-(RASASI)",
+  "HEWOCK", "HINA", "HINA SUPER", "HONY OUD", "HUDSON VALLEY-BY-(GISSAH)", "ICE BURG",
+  "IMPERIAL VALLEY-BY-(GISSAH)", "INVICTUS", "INVICTUS LEGEND", "JADOUR", "JAGUAR BLACK",
+  "JANNATUL BAQI", "JANNATUL FIRDOS", "JASMIN", "KASHMIRY OUD", "KASTURI", "KESAR CHANDAN",
+  "KHALLAB-BY-(AJMAL)", "KHAMRAH ECCO", "KHAMRAH EXTRA", "KHAS", "KHAS SUPER", "KHASH-K",
+  "LABBAIK", "LACOSTE WHITE", "LADY MILLION", "LAMSAT HARIR-BY-(ARABIYAT)", "LEATHER OUD-BY-(DIOR)",
+  "M.T", "MADAVI", "MADINA", "MAJMUA ROYEL S.P", "MAJMUA SUPER", "MARJ ECCO-(AHMED.AL.MAGHRIBI)",
+  "MARJ EXTRA-(AHMED.AL.MAGHRIBI)", "MARJAN", "MEGNET", "MIZYAN", "MOGRA SUPER",
+  "MUKHALLAT AL HARMAIN", "MUKHALLAT BADAR", "MUKHALLAT BADAR ECCO", "MUKHALLAT BILAL",
+  "MUKHALLAT FARWA", "MUKHALLAT NABEEL", "MUKHALLAT NO 2000", "MUKHALLAT OUD",
+  "MUKHALLAT OUD MALIKI", "MUKHALLAT OUD SALATIN", "MUKHALLAT ROJA", "MUKHALLAT WARD",
+  "MUKHALLAT ZIARAT", "MUSHER AL DAHAB", "MUSK AL MISRI", "MUSK AL OUD COMBODI",
+  "MUSK AL TAHARA", "MUSK AMBAR", "MUSK NAFA", "MUSK NOBEL", "MUSK RIZALI ECCO",
+  "MUSK RIZALI EXTRA", "MUSK RIZALI SUPER", "MUSK ROSE", "MUSK SAFFAIR", "MUSK SAFI-BY-(NASEEM)",
+  "NICE ZIARAT", "NOORE AJMERI", "NOORIYA", "O M LUCKY-BY-(P.RABANNE)", "OMBRE NOMADE-G",
+  "ONE MILLION-(P.RABANNE)", "OUD & ROSE-(AHMED.AL.MAGHRIBI)", "OUD AL ASWAD", "OUD AL KHAIR",
+  "OUD AL LAYL-BY-(ARABIYAT)", "OUD ARBAB",
+  "TAITENIUM-BY-(AJMAL)", "TAM DAO-BY-(S.R.K)", "TAMA DAO-G", "THE KING", "TOBACO OUD", "TOHFA", "TURKISH ROSE",
+  "TUSCAN LEATHER-BY-(TOMFORD)", "VANITY-BY-(ARMAF)", "VELVET ROSE OUD", "WHITE MUSK", "WHITE OUD", "WHITE OUD EXTRA",
+  "WOOD OUD", "WOOD OUD VANILA", "Y S L LIBRA", "Y S L Y", "ZAFRAN NO 200", "ZAFRAN OUD", "ZAM ZAM ETERNA", "ZORIYAM", "ZORIYAM SUPER"
+];
+
+const products = attarList.map((name, index) => ({
+  id: String(index + 1),
+  name,
+  category: name.toLowerCase().includes('oud') ? 'Oud' :
+            name.toLowerCase().includes('musk') ? 'Musk' :
+            name.toLowerCase().includes('rose') ? 'Rose' :
+            name.toLowerCase().includes('sandal') ? 'Sandal' : 'Premium',
+  price: 250,
+  stock: Math.floor(Math.random() * 100) + 10,
+  createdAt: new Date().toISOString()
+}));
+
+const users = [];
+const orders = [];
+
+fs.writeFileSync(path.join(__dirname, 'data', 'products.json'), JSON.stringify(products, null, 2));
+fs.writeFileSync(path.join(__dirname, 'data', 'users.json'), JSON.stringify(users, null, 2));
+fs.writeFileSync(path.join(__dirname, 'data', 'orders.json'), JSON.stringify(orders, null, 2));
+
+console.log('Database initialized in /data folder.');

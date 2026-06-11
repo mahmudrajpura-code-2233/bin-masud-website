@@ -1,0 +1,77 @@
+[
+  {
+    "name": "",
+    "email": "",
+    "street": "",
+    "city": "",
+    "state": "",
+    "zipCode": "",
+    "country": "India",
+    "customer": "",
+    "items": [
+      {
+        "id": "1",
+        "name": "24 CARET",
+        "price": 250,
+        "size": "12ml",
+        "quantity": 1
+      }
+    ],
+    "total": 250,
+    "id": "ORD-080VVVHJ3",
+    "createdAt": "2026-06-09T05:24:14.073Z",
+    "status": "PROCESSING"
+  },
+  {
+    "name": "fahim",
+    "email": "fahimbodva03@gmail.com",
+    "street": "111, nicho vas near madni masjid, gadha(vaktapur)",
+    "city": "himatnagar",
+    "state": "Gujarat",
+    "zipCode": "",
+    "country": "India",
+    "customer": "fahim",
+    "items": [
+      {
+        "id": "1",
+        "name": "24 CARET",
+        "price": 250,
+        "size": "12ml",
+        "quantity": 1
+      }
+    ],
+    "total": 250,
+    "id": "ORD-O7WCSHM9C",
+    "createdAt": "2026-06-09T07:11:04.927Z",
+    "status": "PROCESSING"
+  },
+  {
+    "name": "Fahim Salim Bodva",
+    "email": "fahimbodva03@gmail.com",
+    "street": "111, nicho vas near madni masjid, gadha(vaktapur)",
+    "city": "himatnagar",
+    "state": "Gujarat",
+    "zipCode": "383010",
+    "country": "India",
+    "orderNotes": "",
+    "customer": "Fahim Salim Bodva",
+    "items": [
+      {
+        "id": "3",
+        "name": "ACQUA DI GIO-BY-(ARMANI)",
+        "price": 250,
+        "size": "12ml",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 250,
+    "discount": 0,
+    "shipping": 100,
+    "total": 350,
+    "paymentMethod": "card",
+    "couponCode": null,
+    "id": "ORD-TY271VIRR",
+    "createdAt": "2026-06-09T07:39:54.614Z",
+    "status": "PROCESSING"
+  }
+]
